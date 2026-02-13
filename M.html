@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Memories Collection</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    .font-poetry {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    
+    @keyframes sparkle {
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .photo-frame {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    .photo-frame:nth-child(2) {
+      animation-delay: -2s;
+    }
+    
+    .photo-frame:nth-child(3) {
+      animation-delay: -4s;
+    }
+    
+    .sparkle {
+      animation: sparkle 2s ease-in-out infinite;
+    }
+    
+    .fade-in {
+      animation: fadeInUp 1s ease-out forwards;
+    }
+    
+    .fade-in-delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .fade-in-delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .fade-in-delay-3 { animation-delay: 0.6s; opacity: 0; }
+    .fade-in-delay-4 { animation-delay: 0.8s; opacity: 0; }
+    
+    .heart-decoration {
+      position: absolute;
+      font-size: 1.5rem;
+      opacity: 0.6;
+    }
+    
+    .photo-placeholder {
+      background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-container" class="h-full w-full overflow-auto" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);"><!-- Floating Hearts Background -->
+   <div class="fixed inset-0 pointer-events-none overflow-hidden"><span class="heart-decoration sparkle" style="top: 10%; left: 5%;">💕</span> <span class="heart-decoration sparkle" style="top: 20%; right: 10%; animation-delay: -0.5s;">✨</span> <span class="heart-decoration sparkle" style="top: 40%; left: 8%; animation-delay: -1s;">💗</span> <span class="heart-decoration sparkle" style="top: 60%; right: 5%; animation-delay: -1.5s;">🌸</span> <span class="heart-decoration sparkle" style="top: 80%; left: 12%; animation-delay: -2s;">💫</span> <span class="heart-decoration sparkle" style="bottom: 15%; right: 15%; animation-delay: -0.7s;">🦋</span> <span class="heart-decoration sparkle" style="top: 30%; right: 20%; animation-delay: -1.2s;">🌹</span> <span class="heart-decoration sparkle" style="bottom: 30%; left: 20%; animation-delay: -1.8s;">💝</span>
+   </div>
+   <div class="relative z-10 max-w-6xl mx-auto px-4 py-12"><!-- Header Section -->
+    <header class="text-center mb-16 fade-in">
+     <div class="inline-block mb-4"><span class="text-4xl">💑</span>
+     </div>
+     <h1 id="main-title" class="font-display text-5xl md:text-6xl font-semibold mb-4" style="color: #e94560;">Our Beautiful Memories</h1>
+     <p id="subtitle" class="font-poetry text-xl md:text-2xl italic" style="color: #f8b4c4;">A journey of love, written in moments</p>
+     <div class="mt-6 flex justify-center gap-2"><span style="color: #e94560;">♥</span> <span style="color: #f8b4c4;">─────</span> <span style="color: #e94560;">♥</span> <span style="color: #f8b4c4;">─────</span> <span style="color: #e94560;">♥</span>
+     </div>
+    </header><!-- First Memory Section -->
+    <section class="mb-20 fade-in fade-in-delay-1">
+     <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="photo-frame order-1">
+       <div class="photo-placeholder rounded-2xl p-2 shadow-2xl" style="background: linear-gradient(145deg, rgba(233,69,96,0.2), rgba(248,180,196,0.1)); border: 2px solid rgba(233,69,96,0.3);">
+        <div class="aspect-square rounded-xl flex items-center justify-center" style="background: linear-gradient(135deg, #2a2a4a 0%, #1a1a3a 100%);">
+         <div class="text-center p-8"><span class="text-6xl mb-4 block"><img src="3.jpeg" alt=""></span>
+          <p class="font-poetry text-lg" style="color: #f8b4c4;">Great selfie with my Lovely Baba</p>
+          <p class="text-sm mt-2" style="color: rgba(248,180,196,0.6);">After long time i feel so happy with you</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="order-2 text-center md:text-left px-4"><span class="text-3xl mb-4 block">🌹</span>
+       <p id="poem-1" class="font-poetry text-xl md:text-2xl leading-relaxed italic" style="color: #f0f0f0;">In your eyes, I found my home,<br>
+         A place where love has freely grown.<br>
+         Every glance, a gentle touch,<br>
+         I never knew I'd love this much.</p>
+       <div class="mt-6" style="color: #e94560;">
+        — First Sight —
+       </div>
+      </div>
+     </div>
+    </section><!-- Second Memory Section -->
+    <section class="mb-20 fade-in fade-in-delay-2">
+     <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="order-2 md:order-1 text-center md:text-right px-4"><span class="text-3xl mb-4 block">🦋</span>
+       <p id="poem-2" class="font-poetry text-xl md:text-2xl leading-relaxed italic" style="color: #f0f0f0;">Like stars that dance across the night,<br>
+         You fill my world with pure delight.<br>
+         With every smile, my heart takes flight,<br>
+         You are my moon, my guiding light.</p>
+       <div class="mt-6" style="color: #e94560;">
+        — Endless Wonder —
+       </div>
+      </div>
+      <div class="photo-frame order-1 md:order-2">
+       <div class="photo-placeholder rounded-2xl p-2 shadow-2xl" style="background: linear-gradient(145deg, rgba(233,69,96,0.2), rgba(248,180,196,0.1)); border: 2px solid rgba(233,69,96,0.3);">
+        <div class="aspect-square rounded-xl flex items-center justify-center" style="background: linear-gradient(135deg, #2a2a4a 0%, #1a1a3a 100%);">
+         <div class="text-center p-8"><span class="text-6xl mb-4 block"><img src="wonder.jpeg" alt=""></span>
+          <p class="font-poetry text-lg" style="color: #f8b4c4;">A moment of wonder and love💕</p>
+          <p class="text-sm mt-2" style="color: rgba(248,180,196,0.6);">That time i felt so happy and loved</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Third Memory Section -->
+    <section class="mb-20 fade-in fade-in-delay-3">
+     <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="photo-frame order-1">
+       <div class="photo-placeholder rounded-2xl p-2 shadow-2xl" style="background: linear-gradient(145deg, rgba(233,69,96,0.2), rgba(248,180,196,0.1)); border: 2px solid rgba(233,69,96,0.3);">
+        <div class="aspect-square rounded-xl flex items-center justify-center" style="background: linear-gradient(135deg, #2a2a4a 0%, #1a1a3a 100%);">
+         <div class="text-center p-8"><span class="text-6xl mb-4 block"><img src="heart.jpeg" alt=""></span>
+          <p class="font-poetry text-lg" style="color: #f8b4c4;">Together forever</p>
+          <p class="text-sm mt-2" style="color: rgba(248,180,196,0.6);">Our love story continues</p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="order-2 text-center md:text-left px-4"><span class="text-3xl mb-4 block">✨</span>
+       <p id="poem-3" class="font-poetry text-xl md:text-2xl leading-relaxed italic" style="color: #f0f0f0;">Through every season, rain or shine,<br>
+         My heart beats softly next to thine.<br>
+         In this dance of you and me,<br>
+         Forever is where I want to be.</p>
+       <div class="mt-6" style="color: #e94560;">
+        — Forever Yours —
+       </div>
+      </div>
+     </div>
+    </section><!-- Photo Gallery Grid -->
+    <section class="mb-16 fade-in fade-in-delay-4">
+     <h2 class="font-display text-3xl text-center mb-8" style="color: #e94560;">More Precious Moments</h2>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="photo-placeholder aspect-square rounded-xl flex items-center justify-center hover:scale-105 transition-transform cursor-pointer" style="background: linear-gradient(135deg, rgba(233,69,96,0.15), rgba(248,180,196,0.1)); border: 1px solid rgba(233,69,96,0.2);"><span class="text-3xl"><img src="hug.jpeg" alt=""></span>
+      </div>
+      <div class="photo-placeholder aspect-square rounded-xl flex items-center justify-center hover:scale-105 transition-transform cursor-pointer" style="background: linear-gradient(135deg, rgba(233,69,96,0.15), rgba(248,180,196,0.1)); border: 1px solid rgba(233,69,96,0.2);"><span class="text-3xl"><img src="MK.jpeg" alt=""></span>
+      </div>
+      <div class="photo-placeholder aspect-square rounded-xl flex items-center justify-center hover:scale-105 transition-transform cursor-pointer" style="background: linear-gradient(135deg, rgba(233,69,96,0.15), rgba(248,180,196,0.1)); border: 1px solid rgba(233,69,96,0.2);"><span class="text-3xl"><img src="c.jpeg" alt=""></span>
+      </div>
+      <div class="photo-placeholder aspect-square rounded-xl flex items-center justify-center hover:scale-105 transition-transform cursor-pointer" style="background: linear-gradient(135deg, rgba(233,69,96,0.15), rgba(248,180,196,0.1)); border: 1px solid rgba(233,69,96,0.2);"><span class="text-3xl"><img src="s.jpeg" alt=""></span>
+      </div>
+     </div>
+    </section><!-- Footer -->
+    <footer class="text-center py-12 fade-in fade-in-delay-4">
+     <div class="inline-block p-8 rounded-2xl" style="background: linear-gradient(135deg, rgba(233,69,96,0.1), rgba(248,180,196,0.05)); border: 1px solid rgba(233,69,96,0.2);"><span class="text-4xl mb-4 block"><video autoplay unmuted loop>
+  <source src="memo.mp4" type="video/mp4">
+</video>
+ </span>
+      <p id="footer-message" class="font-poetry text-2xl italic mb-4" style="color: #f8b4c4;">"Every love story is beautiful, but ours is my favorite"</p>
+      <div class="flex justify-center gap-3 mt-6"><span style="color: #e94560;">♥</span> <span class="font-display" style="color: #f0f0f0;">Made with love</span> <span style="color: #e94560;">♥</span>
+      </div>
+     </div>
+    </footer>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      main_title: "Our Beautiful Memories",
+      subtitle: "A journey of love, written in moments",
+      poem_1: "In your eyes, I found my home,\nA place where love has freely grown.\nEvery glance, a gentle touch,\nI never knew I'd love this much.",
+      poem_2: "Like stars that dance across the night,\nYou fill my world with pure delight.\nWith every smile, my heart takes flight,\nYou are my moon, my guiding light.",
+      poem_3: "Through every season, rain or shine,\nMy heart beats softly next to thine.\nIn this dance of you and me,\nForever is where I want to be.",
+      footer_message: "\"Every love story is beautiful, but ours is my favorite\"",
+      primary_color: "#e94560",
+      secondary_color: "#f8b4c4",
+      text_color: "#f0f0f0",
+      background_color: "#1a1a2e",
+      accent_color: "#0f3460",
+      font_family: "Playfair Display",
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      // Update text content
+      document.getElementById('main-title').textContent = config.main_title || defaultConfig.main_title;
+      document.getElementById('subtitle').textContent = config.subtitle || defaultConfig.subtitle;
+      
+      // Update poems with line breaks
+      const poem1 = config.poem_1 || defaultConfig.poem_1;
+      const poem2 = config.poem_2 || defaultConfig.poem_2;
+      const poem3 = config.poem_3 || defaultConfig.poem_3;
+      
+      document.getElementById('poem-1').innerHTML = poem1.replace(/\n/g, '<br>');
+      document.getElementById('poem-2').innerHTML = poem2.replace(/\n/g, '<br>');
+      document.getElementById('poem-3').innerHTML = poem3.replace(/\n/g, '<br>');
+      
+      document.getElementById('footer-message').textContent = config.footer_message || defaultConfig.footer_message;
+
+      // Update colors
+      const primaryColor = config.primary_color || defaultConfig.primary_color;
+      const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const bgColor = config.background_color || defaultConfig.background_color;
+      const accentColor = config.accent_color || defaultConfig.accent_color;
+
+      document.getElementById('main-title').style.color = primaryColor;
+      document.getElementById('subtitle').style.color = secondaryColor;
+      
+      document.querySelectorAll('#poem-1, #poem-2, #poem-3').forEach(el => {
+        el.style.color = textColor;
+      });
+
+      document.getElementById('app-container').style.background = 
+        `linear-gradient(135deg, ${bgColor} 0%, ${accentColor} 50%, ${accentColor} 100%)`;
+
+      // Update fonts
+      const fontFamily = config.font_family || defaultConfig.font_family;
+      const fontSize = config.font_size || defaultConfig.font_size;
+      
+      document.querySelectorAll('.font-display').forEach(el => {
+        el.style.fontFamily = `${fontFamily}, serif`;
+      });
+      
+      document.querySelectorAll('.font-poetry').forEach(el => {
+        el.style.fontSize = `${fontSize * 1.25}px`;
+      });
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => config.accent_color || defaultConfig.accent_color,
+            set: (value) => { config.accent_color = value; window.elementSdk.setConfig({ accent_color: value }); }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => config.primary_color || defaultConfig.primary_color,
+            set: (value) => { config.primary_color = value; window.elementSdk.setConfig({ primary_color: value }); }
+          },
+          {
+            get: () => config.secondary_color || defaultConfig.secondary_color,
+            set: (value) => { config.secondary_color = value; window.elementSdk.setConfig({ secondary_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => config.font_family || defaultConfig.font_family,
+          set: (value) => { config.font_family = value; window.elementSdk.setConfig({ font_family: value }); }
+        },
+        fontSizeable: {
+          get: () => config.font_size || defaultConfig.font_size,
+          set: (value) => { config.font_size = value; window.elementSdk.setConfig({ font_size: value }); }
+        }
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["main_title", config.main_title || defaultConfig.main_title],
+        ["subtitle", config.subtitle || defaultConfig.subtitle],
+        ["poem_1", config.poem_1 || defaultConfig.poem_1],
+        ["poem_2", config.poem_2 || defaultConfig.poem_2],
+        ["poem_3", config.poem_3 || defaultConfig.poem_3],
+        ["footer_message", config.footer_message || defaultConfig.footer_message]
+      ]);
+    }
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9cc8a0f9d699a996',t:'MTc3MDg2MzA1Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
